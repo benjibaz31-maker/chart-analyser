@@ -2,5 +2,9 @@
   "XAU/EUR_2026-12-04": {
     "signal": "BUY",
     "sent_at": "16:38 UTC"
+  },
+  "XAU/EUR_2026-12-09": {
+    "signal": "BUY",
+    "sent_at": "04:31 UTC"
   }
 }
