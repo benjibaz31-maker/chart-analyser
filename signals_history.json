@@ -490,9 +490,10 @@
     "tp": "3533.2",
     "lot": "0.01",
     "rr": "1:2",
-    "result": "pending",
+    "result": "TP",
     "backtest_wr": 100,
     "backtest_n": 10,
-    "backtest_reco": "GO"
+    "backtest_reco": "GO",
+    "result_checked": "2026-12-09T22:02:05Z"
   }
 ]
