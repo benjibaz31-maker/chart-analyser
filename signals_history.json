@@ -475,5 +475,24 @@
     "backtest_n": 9,
     "backtest_reco": "GO",
     "result_checked": "2026-12-07T02:57:46Z"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "04:31",
+    "created_at": "2026-12-09T04:31:58Z",
+    "pair": "XAUEUR",
+    "signal": "BUY",
+    "score_h1": 65,
+    "score_h4": 45,
+    "partial": true,
+    "entry": "3503.2",
+    "sl": "3488.2",
+    "tp": "3533.2",
+    "lot": "0.01",
+    "rr": "1:2",
+    "result": "pending",
+    "backtest_wr": 100,
+    "backtest_n": 10,
+    "backtest_reco": "GO"
   }
 ]
